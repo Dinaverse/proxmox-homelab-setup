@@ -175,3 +175,7 @@ pct exec 102 -- bash -c 'cd /opt/npm && docker-compose pull && docker-compose up
 - NPM admin (port 8x) bound to localhost only — SSH tunnel required
 - Proxmox firewall enabled: SSH and web UI restricted to LAN + Tailscale
 - rpcbind disabled (was port 11x)
+
+## License
+
+See [LICENSING.md](LICENSING.md) for exact file-level scope and exclusions.
